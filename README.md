@@ -33,7 +33,8 @@ Este é meu portfólio pessoal desenvolvido com **React**, onde apresento meus p
 │   │   ├── imageSkills/
 │   │   ├── imageNetwork/
 │   │   ├── imageWork/
-│   │   ├── imageSkills/
+│   │   ├── ImageSkills.jsx
+│   │   ├── ImageWork.jsx
 │   │   └── logo.svg
 │   │
 │   ├── components/
